@@ -1,6 +1,6 @@
 # 扬帆云官网
 
-扬帆云官网入口：[点击进入扬帆云官网](https://aff.kitdude.com/yangfan)
+扬帆云官网入口：[点击进入扬帆云官网](https://aff.kitdude.com/yangfan?utm_source=github.com%2FPlane009%2Fyangfanyun&utm_content=article_inline)
 
 扬帆云提供 LV1–LV4、旗舰版大流量以及不限时流量套餐，月付 ¥19.99 起，月流量从 100 GB 到 1.2 TB。不同等级按节点范围、速率、设备数和流量区分，既适合普通个人用户，也覆盖游戏、跨境办公和家庭共享等高流量场景。
 
@@ -62,7 +62,7 @@ LV4 和旗舰版页面还列出了季付及以上赠送一个月的活动。
 
 ### 扬帆云官网地址是什么？
 
-扬帆云官网入口为：[https://aff.kitdude.com/yangfan](https://aff.kitdude.com/yangfan)。
+扬帆云官网入口为：[https://aff.kitdude.com/yangfan](https://aff.kitdude.com/yangfan?utm_source=github.com%2FPlane009%2Fyangfanyun&utm_content=article_inline)。
 
 ### 扬帆云流量什么时候重置？
 
@@ -78,4 +78,4 @@ LV3 页面列出部分 IEPL，LV4 页面列出全 IEPL。
 
 ## 进入扬帆云官网
 
-[点击进入扬帆云官网，比较周期与不限时套餐](https://aff.kitdude.com/yangfan)
+[点击进入扬帆云官网，比较周期与不限时套餐](https://aff.kitdude.com/yangfan?utm_source=github.com%2FPlane009%2Fyangfanyun&utm_content=article_inline)
